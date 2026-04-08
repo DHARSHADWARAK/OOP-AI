@@ -1,0 +1,96 @@
+2026-04-02 10:49:38,266 - app_logger - INFO - Pipeline started
+2026-04-02 10:49:38,267 - app_logger - INFO - Loading input
+2026-04-02 10:50:26,345 - app_logger - INFO - Pipeline started
+2026-04-02 10:50:26,345 - app_logger - INFO - Loading input
+2026-04-02 10:54:23,757 - app_logger - INFO - Pipeline started
+2026-04-02 10:54:23,758 - app_logger - INFO - Loading input
+2026-04-02 10:54:23,758 - app_logger - INFO - Validating input
+2026-04-02 10:54:23,759 - app_logger - INFO - Preprocessing input
+2026-04-02 10:54:23,759 - app_logger - INFO - Parsing data
+2026-04-02 10:54:23,760 - app_logger - INFO - Analyzing data
+2026-04-02 10:54:23,761 - app_logger - INFO - Making decision
+2026-04-02 10:54:23,761 - app_logger - INFO - Generating response
+2026-04-02 10:54:23,763 - app_logger - INFO - Pipeline completed successfully
+2026-04-02 10:58:29,844 - app_logger - INFO - Pipeline started
+2026-04-02 10:58:29,845 - app_logger - INFO - Loading input
+2026-04-02 10:58:29,845 - app_logger - ERROR - Pipeline failed: File not found: Invoice INV-123 dated 10 Jan amount ₹5000
+2026-04-02 11:00:26,319 - app_logger - INFO - Pipeline started
+2026-04-02 11:00:26,321 - app_logger - INFO - Loading input
+2026-04-02 11:00:26,321 - app_logger - INFO - Validating input
+2026-04-02 11:00:26,322 - app_logger - INFO - Preprocessing input
+2026-04-02 11:00:26,322 - app_logger - INFO - Parsing data
+2026-04-02 11:00:26,324 - app_logger - INFO - Analyzing data
+2026-04-02 11:00:26,324 - app_logger - INFO - Making decision
+2026-04-02 11:00:26,325 - app_logger - INFO - Generating response
+2026-04-02 11:00:26,325 - app_logger - INFO - Pipeline completed successfully
+2026-04-02 11:00:26,326 - app_logger - INFO - Pipeline started
+2026-04-02 11:00:26,326 - app_logger - INFO - Cache hit for input
+2026-04-02 11:19:36,615 - app_logger - INFO - Pipeline started
+2026-04-02 11:19:36,616 - app_logger - INFO - Loading input
+2026-04-02 11:19:36,617 - app_logger - INFO - Validating input
+2026-04-02 11:19:36,617 - app_logger - INFO - Preprocessing input
+2026-04-02 11:19:36,617 - app_logger - INFO - Parsing data
+2026-04-02 11:19:36,619 - app_logger - INFO - Analyzing data
+2026-04-02 11:19:36,619 - app_logger - INFO - Making decision
+2026-04-02 11:19:36,619 - app_logger - INFO - Generating response
+2026-04-02 11:19:36,619 - app_logger - INFO - Pipeline completed successfully
+2026-04-02 11:19:36,620 - app_logger - INFO - Pipeline started
+2026-04-02 11:19:36,621 - app_logger - WARNING - Cache hit for input
+2026-04-02 11:23:47,369 - app_logger - INFO - Pipeline started
+2026-04-02 11:23:47,370 - app_logger - INFO - Loading input
+2026-04-02 11:23:47,371 - app_logger - INFO - Validating input
+2026-04-02 11:23:47,371 - app_logger - CRITICAL - Pipeline failed: Input must be a string
+2026-04-02 12:08:46,392 - app_logger - INFO - Pipeline started
+2026-04-02 12:08:46,398 - app_logger - INFO - Loading input
+2026-04-02 12:08:46,402 - app_logger - INFO - Validating input
+2026-04-02 12:08:46,403 - app_logger - INFO - Preprocessing input
+2026-04-02 12:08:46,403 - app_logger - INFO - Parsing data
+2026-04-02 12:08:46,404 - app_logger - INFO - Analyzing data
+2026-04-02 12:08:46,405 - app_logger - INFO - Making decision
+2026-04-02 12:08:46,405 - app_logger - INFO - Generating response
+2026-04-02 12:08:46,407 - app_logger - INFO - Pipeline completed successfully
+2026-04-02 12:09:07,431 - app_logger - INFO - Pipeline started
+2026-04-02 12:09:07,433 - app_logger - INFO - Loading input
+2026-04-02 12:09:07,433 - app_logger - INFO - Validating input
+2026-04-02 12:09:07,434 - app_logger - INFO - Preprocessing input
+2026-04-02 12:09:07,434 - app_logger - INFO - Parsing data
+2026-04-02 12:09:07,435 - app_logger - INFO - Analyzing data
+2026-04-02 12:09:07,435 - app_logger - INFO - Making decision
+2026-04-02 12:09:07,437 - app_logger - INFO - Generating response
+2026-04-02 12:09:07,438 - app_logger - INFO - Pipeline completed successfully
+2026-04-02 12:22:55,051 - app_logger - INFO - Pipeline started
+2026-04-02 12:22:55,055 - app_logger - INFO - Loading input
+2026-04-02 12:22:55,057 - app_logger - INFO - Validating input
+2026-04-02 12:22:55,058 - app_logger - INFO - Preprocessing input
+2026-04-02 12:22:55,058 - app_logger - INFO - Parsing data
+2026-04-02 12:22:55,059 - app_logger - INFO - Analyzing data
+2026-04-02 12:22:55,062 - app_logger - INFO - Making decision
+2026-04-02 12:22:55,063 - app_logger - INFO - Generating response
+2026-04-02 12:22:55,075 - app_logger - INFO - Pipeline completed successfully
+2026-04-02 12:25:20,062 - app_logger - INFO - Pipeline started
+2026-04-02 12:25:20,069 - app_logger - INFO - Loading input
+2026-04-02 12:25:20,071 - app_logger - INFO - Validating input
+2026-04-02 12:25:20,077 - app_logger - INFO - Preprocessing input
+2026-04-02 12:25:20,079 - app_logger - INFO - Parsing data
+2026-04-02 12:25:20,080 - app_logger - INFO - Analyzing data
+2026-04-02 12:25:20,080 - app_logger - INFO - Making decision
+2026-04-02 12:25:20,081 - app_logger - INFO - Generating response
+2026-04-02 12:25:20,081 - app_logger - INFO - Pipeline completed successfully
+2026-04-02 12:36:50,334 - app_logger - INFO - Pipeline started
+2026-04-02 12:36:50,335 - app_logger - INFO - Loading input
+2026-04-02 12:36:50,337 - app_logger - INFO - Validating input
+2026-04-02 12:36:50,337 - app_logger - INFO - Preprocessing input
+2026-04-02 12:36:50,338 - app_logger - INFO - Parsing data
+2026-04-02 12:36:50,339 - app_logger - INFO - Analyzing data
+2026-04-02 12:36:50,339 - app_logger - INFO - Making decision
+2026-04-02 12:36:50,340 - app_logger - INFO - Generating response
+2026-04-02 12:36:50,340 - app_logger - INFO - Pipeline completed successfully
+2026-04-02 12:38:33,723 - app_logger - INFO - Pipeline started
+2026-04-02 12:38:33,731 - app_logger - INFO - Loading input
+2026-04-02 12:38:33,732 - app_logger - INFO - Validating input
+2026-04-02 12:38:33,732 - app_logger - INFO - Preprocessing input
+2026-04-02 12:38:33,733 - app_logger - INFO - Parsing data
+2026-04-02 12:38:33,733 - app_logger - INFO - Analyzing data
+2026-04-02 12:38:33,733 - app_logger - INFO - Making decision
+2026-04-02 12:38:33,734 - app_logger - INFO - Generating response
+2026-04-02 12:38:33,734 - app_logger - INFO - Pipeline completed successfully

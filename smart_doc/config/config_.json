@@ -1,0 +1,5 @@
+{
+  "input_handler": "text",
+  "parser": "regex",
+  "decision_engine": "rule"
+}
